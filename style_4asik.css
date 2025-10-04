@@ -1,0 +1,122 @@
+/* ---------- Theme: EcoFuture ---------- */
+:root{
+  --fg:#0b1f17;        /* main text */
+  --muted:#31524b;     /* secondary text */
+  --bg:#ffffff;        /* page background */
+  --brand:#22c55e;     /* eco green */
+  --brand-dark:#16a34a;
+  --panel:#f0fdf4;     /* light green panel */
+  --soft:#ecfdf5;      /* soft mint */
+}
+*{box-sizing:border-box}
+html,body{
+  margin:0; padding:0; background:var(--bg); color:var(--fg);
+  font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+}
+a{color:var(--brand); text-decoration:none}
+a:hover{color:var(--brand-dark)}
+
+/* Header / Hero */
+header{
+  padding:28px 16px;
+  background:linear-gradient(135deg,var(--soft),#ffffff 50%,var(--panel));
+  border-bottom:2px solid #e2e8f0;
+  text-align:center;
+}
+.badge{
+  display:inline-block; padding:6px 10px; border-radius:999px;
+  background:var(--panel); color:var(--brand-dark); font-weight:600; font-size:12px;
+  letter-spacing:.4px; margin-bottom:8px;
+}
+h1{ margin:8px 0 6px; font-size:26px }
+.lead{ color:var(--muted); margin:0; }
+
+/* Sections */
+section{ padding:22px 16px; border-bottom:1px solid #e2e8f0; }
+section h2{ margin:0 0 12px; }
+
+/* ---------- Task 0: Responsive Typography ---------- */
+p{ font-size:16px; line-height:1.7; color:var(--muted); }
+
+/* Tablet */
+@media (min-width:768px){
+  h1{ font-size:34px }
+  p { font-size:18px }
+  section{ padding:28px 24px }
+}
+
+/* Desktop */
+@media (min-width:992px){
+  h1{ font-size:42px }
+  p { font-size:20px }
+  section{ padding:36px 28px }
+}
+
+/* ---------- Task 1: Responsive Layout (CSS only) ---------- */
+.layout{ text-align:center }
+.box{
+  display:inline-flex; width:30%; min-width:220px; height:150px; margin:10px;
+  border-radius:14px; border:2px dashed #d1fae5; background:#ecfdf5;
+  color:#064e3b; font-weight:700; letter-spacing:.3px; align-items:center; justify-content:center;
+}
+.box:nth-child(1){ background:#dcfce7 }
+.box:nth-child(2){ background:#bbf7d0 }
+.box:nth-child(3){ background:#a7f3d0 }
+
+/* Tablet: two per row */
+@media (max-width:992px){ .box{ width:45% } }
+/* Mobile: stacked */
+@media (max-width:600px){ .box{ width:92%; display:block; margin:10px auto } }
+
+/* ---------- “Bootstrap-like” Grid (flex) ---------- */
+.grid{
+  display:flex; flex-wrap:wrap; gap:12px; justify-content:center;
+}
+.col{
+  flex:1 1 30%; min-width:260px; height:100px;
+  background:#f8fafc; border:1px solid #e5e7eb; border-radius:12px;
+  display:flex; align-items:center; justify-content:center; font-weight:600;
+}
+
+/* ---------- Navbar (Task 3) ---------- */
+.navbar{
+  display:flex; justify-content:space-between; align-items:center;
+  background:#0b1f17; color:#ecfdf5; padding:10px 16px; border-radius:12px;
+}
+.navbar .logo{ font-weight:800; font-size:20px; color:#86efac }
+.navbar ul{ list-style:none; display:flex; margin:0; padding:0 }
+.navbar li{ margin-left:14px }
+.navbar a{ color:#ecfdf5 }
+.navbar a:hover{ color:#86efac }
+.menu-toggle{ display:none; font-size:24px; cursor:pointer }
+
+/* Collapse on mobile */
+@media (max-width:768px){
+  .navbar ul{ display:none; flex-direction:column; background:#0f2a20; width:100%; margin-top:10px; border-radius:10px; }
+  .navbar ul.show{ display:flex }
+  .menu-toggle{ display:block }
+}
+
+/* ---------- Task 4: Portfolio ---------- */
+.portfolio{ display:flex; flex-wrap:wrap; gap:20px; }
+.card{
+  flex:1 1 45%; min-width:280px; background:#ffffff; border:1px solid #e5e7eb;
+  border-radius:14px; box-shadow:0 2px 8px rgba(16,185,129,.08); overflow:hidden;
+}
+.card img{ width:100%; height:auto; display:block }
+.card .body{ padding:12px 14px }
+.card h3{ margin:6px 0 8px }
+.sidebar{
+  flex:1 1 25%; min-width:260px; background:var(--panel); border:1px solid #bbf7d0;
+  border-radius:14px; padding:16px;
+}
+.footer{
+  background:#0b1f17; color:#a7f3d0; text-align:center; padding:12px; font-size:14px; margin-top:6px;
+}
+
+/* Extras */
+.kpis{ display:flex; gap:12px; flex-wrap:wrap; margin-top:10px }
+.kpi{
+  flex:1 1 150px; background:#eafff3; border:1px solid #bbf7d0; border-radius:12px;
+  padding:10px; text-align:center; color:#065f46; font-weight:700;
+}

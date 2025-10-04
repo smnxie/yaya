@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>EcoFuture </title>
+  <link rel="stylesheet" href="style_4asik.css">
+</head>
+<body>
+
+  
+  <header>
+    <span class="badge">EcoFuture · Responsive</span>
+    <h1>Together for a Cleaner Planet 🌍</h1>
+    <p class="lead">Student: Aitimbetova Yasmin · Group: IT-2410</p>
+  </header>
+
+  <!-- Task 3: Responsive Navbar (без Bootstrap) -->
+  <section aria-label="Navigation">
+    <nav class="navbar" role="navigation" aria-label="Main Navigation">
+      <div class="logo">EcoFuture</div>
+      <span class="menu-toggle" aria-label="Open menu"
+            onclick="document.querySelector('.navbar ul').classList.toggle('show')">☰</span>
+      <ul>
+        <li><a href="#mission">Mission</a></li>
+        <li><a href="#initiatives">Initiatives</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contacts</a></li>
+      </ul>
+    </nav>
+  </section>
+
+  <!-- Task 0: Responsive Typography -->
+  <section id="mission">
+    <h2>Task 0:Introduction</h2>
+    <p>
+      The EcoFuture project focuses on promoting sustainable development and environmental awareness through modern technology and community action. 
+    </p>
+    <p>
+      The main goal of the project is to create innovative solutions that reduce pollution, save energy, and encourage eco-friendly lifestyles.
+    </p>
+  </section>
+
+  <!-- Task 1: Responsive Layout (CSS only) -->
+  <section id="initiatives">
+    <h2>Task 1:Initiatives for EcoFuture</h2>
+    <p>Three eco-initiatives</p>
+    <div class="layout" aria-label="Eco initiatives">
+      <div class="box" aria-label="Clean Energy">Clean Energy</div>
+      <div class="box" aria-label="Recycling">Recycling</div>
+      <div class="box" aria-label="Water Saving">Water Saving</div>
+    </div>
+  </section>
+
+  <!-- Task 2: “Bootstrap-like” 3 columns using flex -->
+  <section>
+    <h2>Task 2: Ideas for EcoFuture</h2>
+    <div class="grid" role="list">
+      <div class="col" role="listitem"> Green Cities</div>
+      <div class="col" role="listitem"> Zero Waste</div>
+      <div class="col" role="listitem">Clean Transport</div>
+    </div>
+  </section>
+
+  <!-- Task 4: Combined Portfolio (cards + sidebar + KPIs) -->
+  <section id="projects">
+    <h2>Task 4 — Eco Projects Portfolio</h2>
+    <div class="portfolio">
+      <div class="card">
+        <img src="mini-solar-panel.jpg" alt="Solar panels under clear sky">
+        <div class="body">
+          <h3>Solar Village</h3>
+          <p>Pilot solar energy project for a small community to reduce CO₂ emissions.</p>
+          <div class="kpis">
+            <div class="kpi">-18% CO₂</div>
+            <div class="kpi">+35% Clean Energy</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="image.png" alt="Sorted recycling containers">
+        <div class="body">
+          <h3>Smart Recycling</h3>
+          <p>Campus initiative for waste sorting with QR hints and gamification.</p>
+          <div class="kpis">
+            <div class="kpi">75% Sorting</div>
+            <div class="kpi">-40% Waste</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="card">
+        <img src="RYTHM_World-Water-Day_01-WB-2.jpg" alt="Water drop close-up">
+        <div class="body">
+          <h3>Save the Water</h3>
+          <p>Low-cost monitoring and education about tap-water usage at home.</p>
+          <div class="kpis">
+            <div class="kpi">-22% Use</div>
+            <div class="kpi">Community 500+</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="sidebar" id="contact" aria-label="Contacts">
+        <h3>About & Contacts</h3>
+        <p><strong>Aitimbetova Yasmin</strong><br>Group IT-2410</p>
+        <p>Email: <a href="https://www.gmail.com/mail/help/intl/ru/about.html?de.">yasmin200698@gmail.com</a><br>
+           Telegram: <a href="https://t.me/@smnxie">@smxie</a></p>
+        <hr>
+        <p class="small">
+          EcoFuture is not just a project — it is a vision of a cleaner, smarter, and more responsible world. By integrating science, innovation, and community efforts, we can make the future sustainable for generations to come.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="footer">© 2025 EcoFuture · Aitimbetova Yasmin </div>
+
+</body>
+</html>
